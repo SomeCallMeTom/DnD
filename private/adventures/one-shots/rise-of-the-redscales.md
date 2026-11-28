@@ -169,8 +169,8 @@ The Chest contains a *wand of wonder*, a *pearl of power*, and two *feather toke
 
 > [!quote] Read Aloud
 > *The strong musky odour of animals hits your reptilian nostrils. The circular cavern before you contains multiple barrels filled with chunks of old meat, rotting fungi and murky water. Propped up on one of the walls are several ten-foot poles, some of which have rusty metal hooks attached to one end. Other poles end with loops of rope, thicker than a kobold's arm. In addition to the entrance, four other narrow tunnels exit this room, leading into darkness. A variety of low growls, snarls, moans and scrapes can be heard from all four.*
->
-> *In the middle of the chamber several dirty bedrolls are arranged around a fire. A one-armed kobold sits there, staring into the flames. Hearing your approach, he turns around and studies you with his one good eye.*
+> 
+ *In the middle of the chamber several dirty bedrolls are arranged around a fire. A one-armed kobold sits there, staring into the flames. Hearing your approach, he turns around and studies you with his one good eye.*
 >
 > *"Aaah, yip," he says pensively. "Come to replace my old 'prentice?"*
 
