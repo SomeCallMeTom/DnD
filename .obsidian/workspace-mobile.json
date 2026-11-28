@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/adventures/one-shots/rise-of-the-redscales.md",
+                "file": "source/content/category-folder/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "rise-of-the-redscales"
+              "title": "index"
             }
           }
         ]
@@ -172,6 +172,7 @@
   },
   "active": "fb805592b8a4834e",
   "lastOpenFiles": [
+    "private/adventures/one-shots/rise-of-the-redscales.md",
     "source/content/category-folder/index.md",
     "private/adventures/one-shots",
     "private/adventures",
