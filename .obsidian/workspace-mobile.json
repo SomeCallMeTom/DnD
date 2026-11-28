@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "source/content/category-folder/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "index"
             }
           }
         ]
@@ -170,9 +170,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "fb805592b8a4834e",
+  "active": "a0a59732363dbdb2",
   "lastOpenFiles": [
-    "source/README.md",
-    "README.md"
+    "Untitled",
+    "private",
+    "source/content/Clippings/Sports Match Rules.md",
+    "source/content/Dice Tray STL.md",
+    "source/content/index.md",
+    "README.md",
+    "source/README.md"
   ]
 }
