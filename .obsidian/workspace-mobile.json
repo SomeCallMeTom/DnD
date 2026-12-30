@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "source/content/category-folder/index.md",
+                "file": "source/content/Clippings/Alignment.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "Alignment"
             }
           }
         ]
@@ -175,8 +175,9 @@
   },
   "active": "fb805592b8a4834e",
   "lastOpenFiles": [
-    "private/adventures/one-shots/rise-of-the-redscales.md",
     "source/content/category-folder/index.md",
+    "source/content/Clippings/Alignment.md",
+    "private/adventures/one-shots/rise-of-the-redscales.md",
     "private/adventures/one-shots",
     "private/adventures",
     "Untitled",
